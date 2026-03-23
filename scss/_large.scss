@@ -1,0 +1,21 @@
+header, nav, main {
+    max-width: 960px;
+    margin: auto;
+}
+
+/* NAVIGATION STUFF GOES HERE  */
+
+    /* ALWAYS show menu */
+    ul.menuLinks {
+        display: flex;
+    }
+
+    /* remove toggle behavior */
+    ul.menuLinks.open {
+        display: flex;
+    }
+
+    /* hide hamburger button */
+    #theButton {
+        display: none;
+    }
